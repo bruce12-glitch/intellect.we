@@ -249,10 +249,8 @@ Deploy the API service with PostgreSQL and Redis add-ons.
 
 ## License
 
-MIT License - see LICENSE file for details.
+All rights reserved — see [LICENSE](LICENSE) for details.
 
 ## Acknowledgments
 
 - Inspired by [Recall.it](https://recall.it)
-- Built with modern web technologies
-- Thanks to the open-source community
